@@ -1,0 +1,83 @@
+# Python Standard
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit Test / Coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment Variables (Critical for AI Agents with API keys)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Vector Databases & Local Storage
+# ChromaDB
+chroma_db/
+*.sqlite3
+
+# LangChain / AI Specific
+# LangChain often caches stuff in .langchain or similar depending on config, 
+# but mostly it's about not committing API keys or local DBs.
+# Local LLM models (if downloaded via scripts)
+models/
+*.bin
+*.gguf
+
+# Logs
+*.log
